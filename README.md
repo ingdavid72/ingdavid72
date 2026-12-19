@@ -1,24 +1,28 @@
-Desarrollo aplicaciones web responsivas, herramientas de automatización y scripts de análisis de datos utilizando Python, JavaScript (ES6+) y React. Enfocado en escribir código limpio, modular y orientado a resolver problemas operativos reales.
+¡Hola! Soy Cristian Vides 👋
 
-🛠️ Stack Técnico
+Desarrollador de Software Junior | Estudiante de Ingeniería de Sistemas (4.º periodo)
+📍 Ayapel, Córdoba, Colombia 🇨🇴
+Apasionado por construir soluciones prácticas de software, interfaces web responsivas y herramientas automatizadas con Python, JavaScript y React.
 
-
-🚀 Proyectos Seleccionados
-
-• 🛡️ AI Phishing Log Analyzer — Python · Gemini API · Ciberseguridad
-Herramienta de línea de comandos para auditar registros de red y correos sospechosos. Integra la API de Gemini para clasificación de amenazas y cuenta con un motor heurístico local de respaldo para operar sin conexión.
-• 💸 Gestor de Finanzas Web — JavaScript · HTML5 · CSS3
-Aplicación web para el registro, categorización y balance en tiempo real de ingresos y egresos personales mediante manipulación dinámica del DOM y persistencia local.
-• 🏧 ATM Simulator Python — Python · POO
-Sistema transaccional por consola que implementa programación orientada a objetos para gestionar autenticación, consultas de saldo, depósitos y retiros con validación de errores.
-
-📊 Actividad en GitHub
+🛠️ Tecnologías y Herramientas
 
 
-🎓 Formación y Certificaciones
 
-• 🏛️ Ingeniería de Sistemas — Fundación de Educación Superior Nueva América (En curso, 3.º periodo)
-• ⚛️ Developing Front-End Apps with React — IBM
-• 🐍 Programación Orientada a Objetos y Estructuras de Datos en Python — Universidad Austral
-• 🌐 Interactivity with JavaScript, HTML5 & CSS3 — University of Michigan
-• 🖧 Fundamentals of Network Communication & Technical Support — University of Colorado / Google
+
+
+
+
+🚀 Proyectos Destacados
+
+• 🛡️ AI Phishing Log Analyzer: Analizador de logs de seguridad y redes desarrollado en Python con integración de IA (Gemini API) y modo local de respaldo.
+• 💸 Gestor de Finanzas Web: Aplicación web interactiva para el control de ingresos, gastos y presupuesto personal.
+• 🏧 ATM Simulator Python: Simulador de cajero automático por consola con gestión de transacciones, saldos y menú interactivo.
+
+🎓 Certificaciones Destacadas
+
+• Developing Front-End Apps with React – IBM
+• Programación Orientada a Objetos y Estructuras de Datos en Python – Universidad Austral
+• Interactivity with JavaScript, HTML5 & CSS3 – University of Michigan
+• Fundamentals of Network Communication & Technical Support – University of Colorado / Google
+
+📫 Conecta conmigo
