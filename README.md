@@ -1,16 +1,28 @@
-## Hi there 👋
+¡Hola! Soy Cristian Vides 👋
 
-<!--
-**ingdavid72/ingdavid72** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador de Software Junior | Estudiante de Ingeniería de Sistemas (3.º periodo)
+📍 Ayapel, Córdoba, Colombia 🇨🇴
+Apasionado por construir soluciones prácticas de software, interfaces web responsivas y herramientas automatizadas con Python, JavaScript y React.
 
-Here are some ideas to get you started:
+🛠️ Tecnologías y Herramientas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+
+
+
+🚀 Proyectos Destacados
+
+• 🛡️ AI Phishing Log Analyzer: Analizador de logs de seguridad y redes desarrollado en Python con integración de IA (Gemini API) y modo local de respaldo.
+• 💸 Gestor de Finanzas Web: Aplicación web interactiva para el control de ingresos, gastos y presupuesto personal.
+• 🏧 ATM Simulator Python: Simulador de cajero automático por consola con gestión de transacciones, saldos y menú interactivo.
+
+🎓 Certificaciones Destacadas
+
+• Developing Front-End Apps with React – IBM
+• Programación Orientada a Objetos y Estructuras de Datos en Python – Universidad Austral
+• Interactivity with JavaScript, HTML5 & CSS3 – University of Michigan
+• Fundamentals of Network Communication & Technical Support – University of Colorado / Google
+
+📫 Conecta conmigo
